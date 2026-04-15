@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service — AutoContentHQ</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0f0f0f;
+      --surface: #1a1a1a;
+      --border: #2a2a2a;
+      --text: #e8e8e8;
+      --muted: #888;
+      --accent: #f59e0b;
+      --font: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+    }
+    body { background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.8; }
+
+    nav {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 56px;
+      position: sticky; top: 0; z-index: 10;
+    }
+    .logo { font-size: 1.2rem; font-weight: 700; color: var(--accent); letter-spacing: -0.02em; }
+    .nav-links { display: flex; gap: 24px; list-style: none; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
+    .nav-links a:hover, .nav-links a.active { color: var(--text); }
+
+    .page-header {
+      max-width: 760px;
+      margin: 56px auto 40px;
+      padding: 0 24px;
+    }
+    .page-header .label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    .page-header h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 10px; }
+    .page-header .date { color: var(--muted); font-size: 0.88rem; }
+
+    article {
+      max-width: 760px;
+      margin: 0 auto 80px;
+      padding: 0 24px;
+    }
+    article h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 40px;
+      margin-bottom: 14px;
+      padding-left: 14px;
+      border-left: 3px solid var(--accent);
+    }
+    article p {
+      color: var(--muted);
+      margin-bottom: 14px;
+      font-size: 0.95rem;
+    }
+    article ul {
+      color: var(--muted);
+      padding-left: 20px;
+      margin-bottom: 14px;
+      font-size: 0.95rem;
+    }
+    article ul li { margin-bottom: 6px; }
+    article a { color: var(--accent); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 32px 24px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    footer a { color: var(--muted); }
+    footer a:hover { color: var(--text); }
+
+    @media (max-width: 600px) {
+      nav { padding: 0 16px; }
+      .nav-links { gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">AutoContentHQ</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="terms.html" class="active">Terms</a></li>
+    <li><a href="privacy.html">Privacy</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="label">Legal</div>
+  <h1>Terms of Service</h1>
+  <div class="date">Last updated: April 16, 2026</div>
+</div>
+
+<article>
+
+  <h2>1. Acceptance of Terms</h2>
+  <p>By accessing or using AutoContentHQ (the "Service"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not use the Service.</p>
+  <p>These Terms constitute a legally binding agreement between you ("User," "you," or "your") and AutoContentHQ ("we," "us," or "our"). We reserve the right to modify these Terms at any time. Continued use of the Service after changes are posted constitutes acceptance of the updated Terms.</p>
+  <p>You must be at least 13 years old to use the Service. By using the Service, you represent that you meet this age requirement and have the legal capacity to enter into this agreement.</p>
+
+  <h2>2. Description of Service</h2>
+  <p>AutoContentHQ is a web-based application that enables users to generate AI-assisted 6-slide carousel content and upload that content to their TikTok account as drafts via TikTok's official Content Posting API.</p>
+  <p>The Service provides the following core functionality:</p>
+  <ul>
+    <li><strong>AI Content Generation</strong> — Users provide a topic or creative brief; the Service generates structured carousel slides including headlines, body copy, and call-to-action text.</li>
+    <li><strong>TikTok Draft Upload</strong> — Generated carousels are uploaded to the authenticated user's TikTok Drafts folder using TikTok's Content Posting API in INBOX (draft) mode only. Content is never directly published without user action.</li>
+    <li><strong>TikTok Account Integration</strong> — Users authenticate with their TikTok account via TikTok's Login Kit using OAuth 2.0. The Service requests only the permissions necessary for its stated functionality.</li>
+  </ul>
+  <p>The Service is provided "as is" and may be updated, modified, or discontinued at our discretion. We do not guarantee uninterrupted availability.</p>
+
+  <h2>3. User Responsibilities</h2>
+  <p>By using the Service, you agree to:</p>
+  <ul>
+    <li>Use the Service only for lawful purposes and in compliance with all applicable laws and regulations.</li>
+    <li>Comply with TikTok's Terms of Service, Community Guidelines, and any other policies governing your TikTok account.</li>
+    <li>Not use the Service to generate or upload content that is illegal, defamatory, harassing, obscene, fraudulent, or that infringes the intellectual property rights of others.</li>
+    <li>Not attempt to circumvent rate limits, access controls, or security measures of the Service or TikTok's API.</li>
+    <li>Not use the Service to upload spam, coordinated inauthentic behavior content, or content designed to deceive viewers about its origin.</li>
+    <li>Not attempt to reverse engineer, decompile, or extract the source code of the Service.</li>
+    <li>Maintain the security of your account credentials. You are responsible for all activity conducted through your account.</li>
+    <li>Immediately notify us at <a href="mailto:narubian@gmail.com">narubian@gmail.com</a> if you suspect unauthorized access to your account.</li>
+  </ul>
+  <p>You are solely responsible for the content you choose to generate and publish through the Service. We do not review, endorse, or take responsibility for user-generated content uploaded to TikTok via the Service.</p>
+
+  <h2>4. Content Ownership</h2>
+  <p>You retain full ownership of any content you create using the Service, including AI-generated text and any final carousel posts uploaded to your TikTok account.</p>
+  <p>By using the Service, you grant AutoContentHQ a limited, non-exclusive, royalty-free license to process, store temporarily, and transmit your content solely to the extent necessary to provide the Service (for example, formatting content for upload to TikTok).</p>
+  <p>We do not claim ownership of your content. We do not use your content to train AI models or share it with third parties for purposes other than fulfilling the Service's functionality.</p>
+  <p>AI-generated content produced by the Service may not be subject to copyright protection in all jurisdictions. You are responsible for understanding and complying with the intellectual property laws applicable to your use of AI-generated content.</p>
+
+  <h2>5. TikTok API Usage</h2>
+  <p>The Service integrates with TikTok's official developer platform and is subject to TikTok's Developer Terms of Service, Platform Policy, and API guidelines. By using the Service's TikTok integration features, you also agree to be bound by TikTok's applicable terms and policies.</p>
+  <p>The Service uses the following TikTok API products:</p>
+  <ul>
+    <li><strong>Login Kit</strong> — For authenticating your TikTok account via OAuth 2.0.</li>
+    <li><strong>Content Posting API (INBOX/Draft mode)</strong> — For uploading generated carousels to your TikTok Drafts folder. No content is posted directly or published without your explicit action within TikTok.</li>
+  </ul>
+  <p>We will make commercially reasonable efforts to maintain compliance with TikTok's developer requirements. However, TikTok may change its API terms or revoke API access at any time. In such cases, the Service's TikTok integration features may be suspended or discontinued without prior notice. We are not liable for any disruption to the Service caused by TikTok's platform decisions.</p>
+  <p>You authorize the Service to act on your behalf to the extent permitted by the TikTok API permissions you have granted during the OAuth authentication process.</p>
+
+  <h2>6. Disclaimer of Warranties</h2>
+  <p>THE SERVICE IS PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED. TO THE FULLEST EXTENT PERMITTED BY LAW, WE DISCLAIM ALL WARRANTIES INCLUDING, BUT NOT LIMITED TO, IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.</p>
+  <p>We do not warrant that:</p>
+  <ul>
+    <li>The Service will be uninterrupted, error-free, or secure at all times.</li>
+    <li>AI-generated content will be accurate, complete, appropriate, or fit for any particular purpose.</li>
+    <li>Content uploaded to TikTok via the Service will meet TikTok's content policies or will not be removed by TikTok.</li>
+    <li>The Service will be compatible with all devices, browsers, or operating systems.</li>
+  </ul>
+
+  <h2>7. Limitation of Liability</h2>
+  <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL AUTOCONTENTHQ, ITS OPERATORS, AFFILIATES, OR LICENSORS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING FROM YOUR USE OF OR INABILITY TO USE THE SERVICE, INCLUDING BUT NOT LIMITED TO LOSS OF PROFITS, DATA LOSS, ACCOUNT SUSPENSION BY TIKTOK, OR REPUTATIONAL HARM, EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.</p>
+  <p>Our total liability to you for any claims arising from your use of the Service shall not exceed the amount you paid to us in the twelve (12) months preceding the claim, or USD $50, whichever is greater.</p>
+  <p>Some jurisdictions do not allow the exclusion or limitation of certain warranties or liabilities. In such jurisdictions, our liability will be limited to the extent permitted by law.</p>
+
+  <h2>8. Changes to These Terms</h2>
+  <p>We reserve the right to modify these Terms of Service at any time. When we make material changes, we will update the "Last updated" date at the top of this page.</p>
+  <p>Your continued use of the Service after any changes to these Terms constitutes your acceptance of the updated Terms. If you do not agree to the modified Terms, you must discontinue use of the Service.</p>
+  <p>We encourage you to review these Terms periodically to stay informed of any updates.</p>
+
+  <h2>9. Contact</h2>
+  <p>If you have any questions, concerns, or requests regarding these Terms of Service, please contact us at:</p>
+  <p><strong>Email:</strong> <a href="mailto:narubian@gmail.com">narubian@gmail.com</a></p>
+  <p>We will make reasonable efforts to respond to inquiries within five (5) business days.</p>
+
+</article>
+
+<footer>
+  <p>&copy; 2026 AutoContentHQ &nbsp;&middot;&nbsp; <a href="terms.html">Terms of Service</a> &nbsp;&middot;&nbsp; <a href="privacy.html">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="mailto:narubian@gmail.com">Contact</a></p>
+</footer>
+
+</body>
+</html>

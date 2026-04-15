@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — AutoContentHQ</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0f0f0f;
+      --surface: #1a1a1a;
+      --border: #2a2a2a;
+      --text: #e8e8e8;
+      --muted: #888;
+      --accent: #f59e0b;
+      --font: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+    }
+    body { background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.8; }
+
+    nav {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 56px;
+      position: sticky; top: 0; z-index: 10;
+    }
+    .logo { font-size: 1.2rem; font-weight: 700; color: var(--accent); letter-spacing: -0.02em; }
+    .nav-links { display: flex; gap: 24px; list-style: none; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
+    .nav-links a:hover, .nav-links a.active { color: var(--text); }
+
+    .page-header {
+      max-width: 760px;
+      margin: 56px auto 40px;
+      padding: 0 24px;
+    }
+    .page-header .label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    .page-header h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 10px; }
+    .page-header .date { color: var(--muted); font-size: 0.88rem; }
+
+    article {
+      max-width: 760px;
+      margin: 0 auto 80px;
+      padding: 0 24px;
+    }
+    article h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 40px;
+      margin-bottom: 14px;
+      padding-left: 14px;
+      border-left: 3px solid var(--accent);
+    }
+    article p {
+      color: var(--muted);
+      margin-bottom: 14px;
+      font-size: 0.95rem;
+    }
+    article ul {
+      color: var(--muted);
+      padding-left: 20px;
+      margin-bottom: 14px;
+      font-size: 0.95rem;
+    }
+    article ul li { margin-bottom: 6px; }
+    article a { color: var(--accent); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 32px 24px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    footer a { color: var(--muted); }
+    footer a:hover { color: var(--text); }
+
+    @media (max-width: 600px) {
+      nav { padding: 0 16px; }
+      .nav-links { gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">AutoContentHQ</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="terms.html">Terms</a></li>
+    <li><a href="privacy.html" class="active">Privacy</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="label">Legal</div>
+  <h1>Privacy Policy</h1>
+  <div class="date">Last updated: April 16, 2026</div>
+</div>
+
+<article>
+
+  <h2>1. Introduction</h2>
+  <p>AutoContentHQ ("we," "us," or "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, store, and disclose information when you use our Service — a web application that generates AI-powered TikTok carousel content and uploads it to your TikTok Drafts.</p>
+  <p>By using AutoContentHQ, you agree to the collection and use of information as described in this Privacy Policy. If you do not agree, please discontinue use of the Service.</p>
+  <p>This policy applies to all users of the Service regardless of location. Where applicable, we reference compliance with the General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA).</p>
+
+  <h2>2. Information We Collect</h2>
+  <p>We collect only the information necessary to provide the Service. Specifically:</p>
+  <ul>
+    <li><strong>TikTok OAuth Access Token</strong> — When you authenticate via TikTok's Login Kit, we receive an access token that allows the Service to upload content to your TikTok Drafts on your behalf. We do not receive or store your TikTok password.</li>
+    <li><strong>TikTok Basic Profile Information</strong> — Via the <code>user.info.basic</code> scope, we receive your TikTok display name and profile avatar. This is used to identify your session within the Service.</li>
+    <li><strong>Content Inputs</strong> — Topic prompts, creative briefs, or other text you submit to generate carousel content. This data is processed to generate your content and is not retained beyond your active session unless you explicitly save a draft within the Service.</li>
+    <li><strong>Session Data</strong> — Standard session identifiers (cookies) to maintain your authenticated state while using the Service. See Section 7 for details on cookie usage.</li>
+    <li><strong>Usage Logs</strong> — We may collect basic server logs (request timestamps, error codes) for the purpose of diagnosing technical issues. These logs do not contain your content or personal identifying information beyond anonymized IP addresses.</li>
+  </ul>
+  <p>We do not collect payment information, location data, or device identifiers. We do not use tracking pixels or behavioral advertising technologies.</p>
+
+  <h2>3. How We Use Your Information</h2>
+  <p>We use the information we collect solely to operate and improve the Service:</p>
+  <ul>
+    <li><strong>Content Generation</strong> — Your input prompts are sent to an AI content generation service to produce carousel slide text. See Section 5 for information on third-party AI providers.</li>
+    <li><strong>TikTok Draft Upload</strong> — Your OAuth access token is used to authenticate API calls to TikTok's Content Posting API to upload generated carousels to your TikTok Drafts. The Service operates exclusively in INBOX/draft mode — content is never directly published without your explicit action in TikTok.</li>
+    <li><strong>Session Management</strong> — Session cookies and your TikTok profile data are used to keep you authenticated during your session on the Service.</li>
+    <li><strong>Service Improvement</strong> — Aggregated, anonymized usage data (e.g., how many carousels are generated per day) may be used to improve the Service's functionality. This data cannot be linked back to individual users.</li>
+  </ul>
+  <p>We do not sell your personal data to third parties. We do not use your data for targeted advertising. We do not use your content to train AI models.</p>
+
+  <h2>4. Data Storage and Security</h2>
+  <p>We take reasonable technical measures to protect your data:</p>
+  <ul>
+    <li><strong>OAuth Tokens</strong> — TikTok access tokens are stored server-side in an encrypted session store. They are scoped to your active session and are deleted when you log out or when your session expires.</li>
+    <li><strong>Content Inputs</strong> — Topic prompts and generated content are processed in-memory during your session. We do not persistently store your content inputs or generated slides unless you explicitly save them.</li>
+    <li><strong>Transmission Security</strong> — All data transmitted between your browser and our servers is encrypted using TLS (HTTPS). All API calls to TikTok are made over secure connections.</li>
+    <li><strong>Data Retention</strong> — Active session data is retained only for the duration of your session. Server logs are retained for up to 30 days for diagnostic purposes, then deleted.</li>
+  </ul>
+  <p>No system is perfectly secure. While we implement industry-standard safeguards, we cannot guarantee absolute security of data transmitted over the internet.</p>
+
+  <h2>5. Third-Party Services</h2>
+  <p>The Service integrates with the following third-party services to deliver its functionality:</p>
+  <ul>
+    <li><strong>TikTok API (ByteDance)</strong> — We use TikTok's Login Kit for authentication and TikTok's Content Posting API for draft uploads. Your use of these features is also governed by TikTok's Privacy Policy and Terms of Service. TikTok's privacy policy is available at <a href="https://www.tiktok.com/legal/privacy-policy" target="_blank" rel="noopener">tiktok.com/legal/privacy-policy</a>.</li>
+    <li><strong>AI Content Generation (OpenAI / Anthropic Claude)</strong> — Content generation prompts are processed by an AI language model API (such as OpenAI GPT or Anthropic Claude). Prompts sent to these services are subject to their respective data processing agreements and privacy policies. We send only your input prompts — not your TikTok credentials or personal profile data.</li>
+  </ul>
+  <p>We do not share your personal data with third parties except as described above and as required to operate the Service. We do not sell or rent your data to advertisers, data brokers, or any other third parties.</p>
+
+  <h2>6. Your Rights</h2>
+  <p>Depending on your jurisdiction, you may have the following rights regarding your personal data:</p>
+  <ul>
+    <li><strong>Access</strong> — Request a copy of the personal data we hold about you.</li>
+    <li><strong>Deletion</strong> — Request that we delete your personal data. You can also revoke AutoContentHQ's access to your TikTok account at any time via TikTok's app settings under "Manage app permissions."</li>
+    <li><strong>Correction</strong> — Request correction of inaccurate data.</li>
+    <li><strong>Portability</strong> — Request your data in a portable, machine-readable format where technically feasible.</li>
+    <li><strong>Opt-Out of Sale</strong> — We do not sell personal data. If this policy changes, we will provide opt-out mechanisms as required by applicable law.</li>
+  </ul>
+  <p><strong>GDPR users (EEA/UK)</strong>: Our legal basis for processing your data is your explicit consent (given during TikTok OAuth authorization) and legitimate interest in providing a functional service. You have the right to lodge a complaint with your local data protection authority.</p>
+  <p><strong>CCPA users (California)</strong>: We do not sell personal information as defined under the CCPA. California residents may contact us to exercise rights under the CCPA.</p>
+  <p>To exercise any of these rights, contact us at <a href="mailto:narubian@gmail.com">narubian@gmail.com</a>. We will respond to verified requests within 30 days.</p>
+
+  <h2>7. Cookies</h2>
+  <p>AutoContentHQ uses only essential session cookies — small text files stored in your browser to maintain your authenticated state while you use the Service.</p>
+  <p>We use:</p>
+  <ul>
+    <li><strong>Session cookies</strong> — Temporary cookies that identify your login session. These expire when you close your browser or log out.</li>
+  </ul>
+  <p>We do not use persistent tracking cookies, advertising cookies, or analytics cookies. We do not use third-party cookies from advertising networks or social platforms.</p>
+  <p>Most browsers allow you to control or disable cookies in your settings. Disabling session cookies may prevent you from logging in or using the Service.</p>
+
+  <h2>8. Children's Privacy</h2>
+  <p>AutoContentHQ is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided personal information to the Service, please contact us at <a href="mailto:narubian@gmail.com">narubian@gmail.com</a> and we will promptly delete the information.</p>
+  <p>If you are under 13, you are not permitted to use the Service. If you are between 13 and 18, you should review these terms with a parent or guardian before using the Service.</p>
+
+  <h2>9. Changes to This Privacy Policy</h2>
+  <p>We may update this Privacy Policy from time to time to reflect changes in our practices, technology, legal requirements, or other factors. When we make material changes, we will update the "Last updated" date at the top of this page.</p>
+  <p>Your continued use of the Service after any changes to this Privacy Policy constitutes your acceptance of the updated policy. We encourage you to review this page periodically.</p>
+  <p>For significant changes that materially affect how we use your data, we will make reasonable efforts to notify you through the Service interface or by email if we have your contact information.</p>
+
+  <h2>10. Contact</h2>
+  <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:</p>
+  <p><strong>Email:</strong> <a href="mailto:narubian@gmail.com">narubian@gmail.com</a></p>
+  <p>We will make reasonable efforts to respond to privacy inquiries within five (5) business days. For formal data subject requests (GDPR/CCPA), please allow up to 30 days for a full response.</p>
+
+</article>
+
+<footer>
+  <p>&copy; 2026 AutoContentHQ &nbsp;&middot;&nbsp; <a href="terms.html">Terms of Service</a> &nbsp;&middot;&nbsp; <a href="privacy.html">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="mailto:narubian@gmail.com">Contact</a></p>
+</footer>
+
+</body>
+</html>
